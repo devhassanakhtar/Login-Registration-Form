@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login/registration form</title>
+
+    <!-- ========== Css Link ========== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ====== Font Awesome Link ====== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <!-- Full Form Section -->
+
+    <section class="form">
+
+        <!-- Login Form  -->
+        <div class="login__form show">
+            <h2>Login</h2>
+            <form action="" class="contact__form">
+                <div class="user__email">
+                    <span><i id="email_icon" class="fa-solid fa-envelope"></i></span>
+                    <input onkeypress="validateEmail()" type="email" name="" id="contact__email" placeholder="" required>
+                    <label for="" id="email__label">Email</label>
+                </div>
+
+                <div class="user__password">
+                    <span><i id="password_icon" class="fa-solid fa-lock"></i></span>
+                    <input input="validatePassword()" type="password" name="" id="contact__pass" placeholder="" required>
+                    <label for="" id="pass__label">Password</label>
+                </div>
+
+                <div class="remember__me">
+                    <div>
+                        <label for="check" class="remember">
+                            <input type="checkbox" name="" id="check"> <span>Remember me</span>
+                        </label>
+                    </div>
+                    <a href="#">Forget Password?</a>
+                </div>
+
+                <button class="login__btn" id="login__btn" type="submit">Login</button>
+
+                <div class="register__link">
+                    <p>Don't have an account?</p>
+                    <a href="" id="show__sign">SignUp</a>
+                </div>
+            </form>
+        </div>
+
+        <!-- Sign Up Form  -->
+
+        <div class="signup__form hide" id="signup_form">
+            <h2>sign up</h2>
+            <form action="" class="contact__form" id="sign__form">
+                <div class="user__name" id="sign_user_box">
+                    <span><i id="sign_user_icon" class="fa-solid fa-user"></i></span>
+                    <input onkeypress="signUserValidation()" type="text" name="" id="sign_user_email" placeholder="" required>
+                    <label for="" id="sign_user_label">username</label>
+                </div>
+
+                <div class="user__email" id="sign_email_box">
+                    <span><i id="sign_email_icon" class="fa-solid fa-envelope"></i></span>
+                    <input onkeypress="signEmailValidation()" type="email" name="" id="sign_contact__email" placeholder="" required>
+                    <label for="" id="sign_email__label">Email</label>
+                </div>
+
+                <div class="user__password" id="sign_password_box">
+                    <span><i id="sign_password_icon" class="fa-solid fa-lock"></i></span>
+                    <input onkeypress="validateSignPassword()" type="password" name="" id="sign_contact__password" placeholder="" required>
+                    <label for="" id="sign_password__label">Password</label>
+                </div>
+
+                <div class="remember__me">
+                    <div>
+                        <label for="agree" class="remember">
+                            <input onclick="checkValidation()" type="checkbox" name="" id="agree" required> <span id="sign_check">Agree to terms & conditions</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button class="login__btn" id="signup__btn" type="submit">Sign up</button>
+
+                <div class="login__link">
+                    <p>already have an account?</p>
+                    <a href="" id="show__log">Login</a>
+                </div>
+            </form>
+        </div>
+
+        <div id="toastBox"></div>
+    </section>
+
+    <!-- ========= Js File Link ========= -->
+    <script src="app.js"></script>
+    <script src="error.js"></script>
+</body>
+
+</html>
